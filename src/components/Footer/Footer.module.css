@@ -1,0 +1,16 @@
+.footer {
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  justify-content: space-between;
+}
+.link {
+  color: var(--muted);
+  text-decoration: none;
+}
+.link:hover {
+  text-decoration: underline;
+}

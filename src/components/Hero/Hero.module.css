@@ -1,0 +1,33 @@
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid rgba(255, 255, 255, 0.15);
+}
+.copy h1 {
+  margin: 0 0 6px;
+  font-size: 28px;
+}
+.copy p {
+  margin: 0;
+  color: var(--muted);
+}
+@media (min-width: 640px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+  }
+  .avatar {
+    width: 140px;
+    height: 140px;
+  }
+  .copy h1 {
+    font-size: 32px;
+  }
+}
